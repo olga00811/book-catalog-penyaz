@@ -78,7 +78,7 @@ def delete_book(bid: int):
         return {"ok": True}
 
 
-# ГЛАВНАЯ СТРАНИЦА — ВЕСЬ HTML ПРЯМО ЗДЕСЬ (без шаблонизатора)
+# ГЛАВНАЯ СТРАНИЦА — ВЕСЬ HTML 
 @app.get("/", response_class=HTMLResponse)
 def home():
     return """
